@@ -15,3 +15,5 @@ __pycache__/
 *.log
 .vscode/
 monitor_backup.py
+.pytest_cache/
+.ruff_cache/
